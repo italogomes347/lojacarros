@@ -1,0 +1,250 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    padding-top: 100px;
+}
+
+.header-premium {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 6%;
+    background-color: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(15px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo-luxo {
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.nav-luxo {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-luxo a {
+    color: #8f8f8f;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+}
+
+.nav-luxo a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #ffffff;
+    transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-luxo a:hover::after,
+.nav-luxo a.link-ativo::after {
+    width: 100%;
+}
+
+.nav-luxo a:hover,
+.nav-luxo a.link-ativo {
+    color: #ffffff;
+}
+
+.nav-luxo .cta-faq-nav {
+    background-color: rgb(87, 87, 87);
+    color: #000000;
+    padding: 10px 22px;
+}
+
+.nav-luxo .cta-faq-nav::after {
+    display: none;
+}
+
+.banner-notificacao-fina {
+    background-color: #0d0d0d;
+    padding: 15px 6%;
+    border-bottom: 1px solid #222222;
+    color: #8f8f8f;
+    font-size: 0.85rem;
+    font-weight: 300;
+}
+
+.bloco-faq-root {
+    padding: 80px 12%;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: surgimentoSuaveGrade 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.intro-secao-texto {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #222222;
+    padding-bottom: 20px;
+}
+
+.titulo-galeria-luxo {
+    font-size: 2.5rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contador-vendas {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #8f8f8f;
+}
+
+.faq-sanfona-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.faq-item-premium {
+    border-bottom: 1px solid #222222;
+    padding-bottom: 30px;
+}
+
+.faq-gatilho-toggle {
+    display: flex;
+    align-items: center;
+    padding: 40px 0 20px 0;
+    color: #ffffff;
+    position: relative;
+    gap: 20px;
+}
+
+.faq-index {
+    font-family: monospace;
+    font-size: 0.9rem;
+    color: #8f8f8f;
+}
+
+.faq-gatilho-toggle h2 {
+    font-size: 1.35rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.faq-gaveta-resposta {
+    width: 100%;
+}
+
+.faq-conteudo-interno {
+    padding: 0 0 10px 35px;
+}
+
+.faq-conteudo-interno p {
+    color: #8f8f8f;
+    font-size: 1rem;
+    line-height: 1.7;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.faq-conteudo-interno code {
+    background-color: #0d0d0d;
+    color: #ffffff;
+    padding: 3px 8px;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
+.faq-conteudo-interno ul,
+.faq-conteudo-interno ol {
+    padding-left: 20px;
+    margin-bottom: 25px;
+    color: #8f8f8f;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.faq-conteudo-interno li {
+    margin-bottom: 12px;
+}
+
+.faq-conteudo-interno strong {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.terminal-codigo-container {
+    background-color: #0d0d0d;
+    border: 1px solid #222222;
+    padding: 25px;
+    margin-top: 25px;
+    width: 100%;
+    display: block;
+}
+
+.terminal-tag {
+    display: block;
+    font-size: 0.7rem;
+    color: #555555;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.terminal-codigo-container pre {
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+}
+
+.terminal-codigo-container pre code {
+    font-family: monospace;
+    color: #025a09;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    background: none;
+    padding: 0;
+}
+
+@keyframes surgimentoSuaveGrade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+html,
+body,
+div,
+header,
+nav,
+main,
+h1,
+h2,
+h3,
+p,
+span,
+a,
+ul,
+ol,
+li,
+pre,
+code {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}

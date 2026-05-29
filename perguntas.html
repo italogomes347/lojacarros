@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Motors | FAQ Técnico</title>
+    <link rel="stylesheet" href="perguntas.css">
+</head>
+
+<body>
+
+    <header class="header-premium">
+        <div class="logo-luxo">APEX <span style="font-weight: 300; color: #8f8f8f;">MOTORS</span></div>
+        <nav class="nav-luxo">
+            <a href="index.html">Home</a>
+            <a href="estoque.html">Estoque</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="perguntas.html" class="cta-faq-nav link-ativo">Perguntas (FAQ)</a>
+        </nav>
+    </header>
+
+    <div class="banner-notificacao-fina">
+        <p>❓ <strong>Respostas do Trabalho Técnico:</strong> Explicações conceituais detalhadas e exemplos de sintaxe
+            sobre engenharia de front-end, animações e folhas de estilo (CSS).</p>
+    </div>
+
+    <main class="bloco-faq-root">
+        <div class="intro-secao-texto">
+            <h1 class="titulo-galeria-luxo">Perguntas Frequentes</h1>
+            <span class="contador-vendas">Engenharia de Interface</span>
+        </div>
+
+        <div class="faq-sanfona-container">
+
+            <div class="faq-item-premium">
+                <div class="faq-gatilho-toggle">
+                    <span class="faq-index">01</span>
+                    <h2>O que são Keyframes no CSS?</h2>
+                </div>
+                <div class="faq-gaveta-resposta">
+                    <div class="faq-conteudo-interno">
+                        <p>A regra incremental <code>@keyframes</code> é o pilar fundamental para o desenvolvimento de
+                            animações cronológicas complexas no ambiente web moderno.</p>
+                        <ul>
+                            <li><strong>Para que servem:</strong> Permitem fragmentar e ditar alterações graduais de
+                                propriedades visuais ao longo de uma linha de tempo virtual, sem a necessidade de
+                                scripts de processamento em JavaScript.</li>
+                            <li><strong>Como funcionam:</strong> Operam por meio de marcadores percentuais que partem de
+                                <code>0%</code> (ou a palavra-chave <code>from</code>) e se estendem até
+                                <code>100%</code> (ou <code>to</code>). O navegador interpreta esses checkpoints e
+                                calcula matematicamente as fases intermediárias dos elementos quadro a quadro.</li>
+                            <li><strong>Onde são utilizados:</strong> Empregados na criação de efeitos de carregamento
+                                (loaders), transições suaves de banners, menus dinâmicos e componentes interativos de
+                                alta fidelidade visual.</li>
+                        </ul>
+                        <div class="terminal-codigo-container">
+                            <span class="terminal-tag"></span>
+                            <pre><code>@keyframes pulsarOpacidade {
+    from { opacity: 0.3; }
+    50% { opacity: 1.0; }
+    to { opacity: 0.3; }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item-premium">
+                <div class="faq-gatilho-toggle">
+                    <span class="faq-index">02</span>
+                    <h2>O que faz a propriedade animation?</h2>
+                </div>
+                <div class="faq-gaveta-resposta">
+                    <div class="faq-conteudo-interno">
+                        <p>A propriedade composta <code>animation</code> vincula os blocos de instruções criados nos
+                            <code>@keyframes</code> diretamente à tag ou classe que sofrerá a mutação visual, ditando o
+                            ritmo e comportamento do ciclo.</p>
+                        <ul>
+                            <li><strong>duration:</strong> Estipula a duração temporal que o ciclo completo da animação
+                                leva para ir do início ao fim (declarado em segundos como <code>2s</code> ou
+                                milissegundos como <code>400ms</code>).</li>
+                            <li><strong>infinite:</strong> Aplica um loop cíclico ininterrupto, fazendo com que a
+                                animação reinicie perpetuamente.</li>
+                            <li><strong>alternate:</strong> Faz com que o ciclo inverta a direção a cada repetição, indo
+                                do fim para o início de forma alternada.</li>
+                            <li><strong>linear:</strong> Mantem uma velocidade totalmente constante do início ao fim do
+                                trajeto.</li>
+                            <li><strong>ease:</strong> Configuração padrão que inicia de forma moderada, acelera no meio
+                                e desacelera suavemente no fim.</li>
+                            <li><strong>ease-in:</strong> Início de movimento lento com aceleração contínua até o último
+                                estágio.</li>
+                            <li><strong>ease-out:</strong> Dispara em velocidade máxima e desacelera de maneira suave
+                                nos instantes finais.</li>
+                            <li><strong>ease-in-out:</strong> Curva simétrica que apresenta início lento, transição
+                                acelerada no centro e frenagem suave no desfecho.</li>
+                        </ul>
+                        <div class="terminal-codigo-container">
+                            <span class="terminal-tag"></span>
+                            <pre><code>.card-carro {
+    animation-name: pulsarOpacidade;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item-premium">
+                <div class="faq-gatilho-toggle">
+                    <span class="faq-index">03</span>
+                    <h2>Explique as funções de interpolação e transformação de estado</h2>
+                </div>
+                <div class="faq-gaveta-resposta">
+                    <div class="faq-conteudo-interno">
+                        <p>As diretivas de modificação controlam a resposta física de escala e o deslocamento cartesiano
+                            de um elemento na tela do navegador:</p>
+                        <ul>
+                            <li><strong>transition:</strong> Cria uma suavização automática no tempo quando uma
+                                propriedade muda de valor (ex: mudar cor de fundo ao passar o mouse). Necessita de um
+                                gatilho.</li>
+                            <li><strong>transform: translateY():</strong> Modifica as coordenadas espaciais do elemento
+                                estritamente ao longo do eixo vertical (Y). Valores positivos deslocam para baixo e
+                                negativos para cima.</li>
+                            <li><strong>transform: scale():</strong> Altera as proporções dimensionais do objeto
+                                gráfico. O valor <code>1</code> representa o tamanho real, abaixo de 1 encolhe o
+                                elemento e acima expande.</li>
+                        </ul>
+                        <div class="terminal-codigo-container">
+                            <span class="terminal-tag"></span>
+                            <pre><code>.botao-showroom:hover {
+    transform: translateY(-5px) scale(1.02);
+    transition: transform 0.4s ease;
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item-premium">
+                <div class="faq-gatilho-toggle">
+                    <span class="faq-index">04</span>
+                    <h2>Qual a diferença entre transition, transform e animation?</h2>
+                </div>
+                <div class="faq-gaveta-resposta">
+                    <div class="faq-conteudo-interno">
+                        <p>Embora atuem juntos para gerar dinamismo na interface, esses conceitos possuem escopos
+                            mecânicos totalmente distintos:</p>
+                        <ul>
+                            <li><strong>transform:</strong> Altera a geometria física do elemento no espaço
+                                bidimensional ou tridimensional (rotacionar, distorcer, mover de lugar ou mudar
+                                tamanho). O transform sozinho acontece de forma instantânea e estática, sem suavização
+                                de frames.</li>
+                            <li><strong>transition:</strong> Utilizado para suavizar a transição numérica entre dois
+                                estados discretos (padrão e hover). Ela obrigatoriamente depende de uma ação externa do
+                                usuário ou mudança de classe para disparar. É sempre uma transição simples de ponto A
+                                para ponto B.</li>
+                            <li><strong>animation:</strong> Uma solução autônoma avançada. Não depende de gatilhos
+                                externos e pode ser executada logo no carregamento da página. Permite múltiplos estágios
+                                complexos e repetitivos graças ao uso associado com os @keyframes.</li>
+                        </ul>
+                        <div class="terminal-codigo-container">
+                            <span class="terminal-tag"></span>
+                            <pre><code>.item-galeria { transform: rotate(0deg); transition: transform 0.3s; }
+.item-galeria:hover { transform: rotate(5deg); }</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item-premium">
+                <div class="faq-gatilho-toggle">
+                    <span class="faq-index">05</span>
+                    <h2>Cite 3 exemplos reais de animações em sites modernos</h2>
+                </div>
+                <div class="faq-gaveta-resposta">
+                    <div class="faq-conteudo-interno">
+                        <p>Na arquitetura moderna de interfaces com foco em usabilidade (UX), as microanimações são
+                            empregadas em contextos práticos:</p>
+                        <ol>
+                            <li><strong>Skeleton Loading Screen:</strong> Blocos retangulares de tonalidade cinza que
+                                mimetizam caixas de texto e imagens, piscando a opacidade ciclicamente enquanto a
+                                requisição aguarda os dados reais.</li>
+                            <li><strong>Efeito Scroll Reveal:</strong> Textos e cartões de produtos estruturados em
+                                opacidade zero que realizam uma leve subida matemática em direção ao topo ao entrarem no
+                                campo de visão ativa do usuário.</li>
+                            <li><strong>Microinterações de Feedback Clínico:</strong> Botões que reduzem sutilmente sua
+                                escala proporcional de tamanho instantaneamente na pseudoclasse :active, fornecendo a
+                                percepção tátil de clique físico.</li>
+                        </ol>
+                        <div class="terminal-codigo-container">
+                            <span class="terminal-tag"></span>
+                            <pre><code>.caixa-carregando {
+    animation: pulsarOpacidade 1.5s linear infinite;
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
